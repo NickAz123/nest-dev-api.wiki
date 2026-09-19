@@ -1,4 +1,4 @@
-# Nest JS API QuickStart Template
+# Nest JS API Template
 ```v2.0.0```
 
 This repository source code was created for those who want to start bringing their app idea to life as soon as possible. To start building with minimal starting resistance. 
