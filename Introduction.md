@@ -31,3 +31,12 @@ The API source code, PostgreSQL database, and Redis session storage instances ar
 
 # Current Versioning
 
+| Component | Version |
+| --------- | ------- |
+|Nest.js|11.0.0|
+|pg|8.23.0|
+|Redis|6.2.1|
+|Redis (Container)|7|
+|bcrypt|5.1.1|
+|PostgreSQL (Container)|16|
+
