@@ -28,3 +28,6 @@ Industry standard password hashing is already implemented in the code. Simply re
 ## Docker Containerization
 
 The API source code, PostgreSQL database, and Redis session storage instances are all configured to run in containers handled by the local installation of `Docker`. During local development, the Database and Redis session are run in separate containers, while in a production environment, the API is run in a third. This makes things consistent and easy to maintain, spin up, reset, and manage. 
+
+# Current Versioning
+
