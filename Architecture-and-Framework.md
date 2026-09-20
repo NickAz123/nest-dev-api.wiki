@@ -9,6 +9,7 @@ For the uninitiated, amateurs, or those unfamiliar with the `nest.js` framework,
 The blueprint of the application, and declares all the modules, validations and filters that will be used.
 
 ***Imports*** - pulls in all modules created for your app, and their logic.
+
 ***Providers*** - register singletons that are available to the entire app.
 
 Exports this collection of used items, to be used in the next step.
