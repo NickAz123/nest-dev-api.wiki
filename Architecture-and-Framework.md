@@ -1,6 +1,6 @@
 # Architecture and Framework
 
-For the uninitiated, amateurs, or those unfamiliar with the `nest.js` framework, here is where you can find a step by step, concise and easily explained guide behind the entire code structure. This can help you understand the source code, and help you better navigate what you're trying to build and/or develop.
+For the uninitiated, amateurs, or those unfamiliar with the `nest.js` framework, here is where you can find a step by step, concise and easily explained guide behind the entire code structure. This can help you understand and navigate the source code, making it easier to develop and build upon.
 
 # Top Level `/src`
 
